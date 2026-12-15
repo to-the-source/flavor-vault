@@ -8,7 +8,7 @@ Discover and explore delicious recipes
 
 ## Prerequisites
 
-- [Node.js](https://nodejs.org/en/download/) >= 22
+- [Node.js](https://nodejs.org/en/download/) >= 24
 
 ## Running
 
